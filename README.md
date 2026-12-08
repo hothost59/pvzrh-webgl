@@ -1,8 +1,10 @@
 # Plants vs. Zombies RH — WebGL
 
+▶ **Play now:** https://hothost59.github.io/pvz-webgl-player/
+
 A single-file web player for the recovered **Plants vs. Zombies RH** Unity WebGL build.
 
-Open `index.html` in a browser (or host it anywhere) and press **Play**. The game assets are streamed from this repository in ~15 MB chunks and assembled in the browser.
+Open `index.html` in a browser (or host it anywhere) and press **Play**. The standalone player also lives at https://github.com/hothost59/pvz-webgl-player. The game assets are streamed from this repository in ~15 MB chunks and assembled in the browser.
 
 ## How it works
 
