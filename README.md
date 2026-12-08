@@ -1,4 +1,5 @@
 # Plants vs. Zombies RH — WebGL
+A webport of Plants vs Zombies Fusion (RH). Not translated, still in chinese. sadness for those of you who can't read. not done yet.
 
 A single-file web player for the recovered **Plants vs. Zombies RH** Unity WebGL build.
 
