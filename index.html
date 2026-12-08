@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#0a0d08">
+<title>Plants vs. Zombies RH</title>
+<link rel="icon" href="data:image/x-icon;base64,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">
+<style>
+:root{
+  color-scheme: dark;
+  --green:#8ed14b; --green-dark:#4c8f2b; --ink:#edf5e8;
+  --panel:rgba(8,14,6,.82);
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{
+  margin:0; display:flex; align-items:center; justify-content:center; overflow:hidden;
+  background:radial-gradient(1000px 620px at 50% -10%,#1b2a11 0%,#0b1007 55%,#040603 100%);
+  color:var(--ink); font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;
+  -webkit-tap-highlight-color:transparent;
+}
+#stage{
+  position:relative; width:min(100vw,calc(100vh * 16 / 9)); aspect-ratio:16/9;
+  background:#000; overflow:hidden; box-shadow:0 30px 90px rgba(0,0,0,.85);
+}
+#unity-canvas{display:block;width:100%;height:100%;background:#000;outline:none}
+#boot{
+  position:absolute; inset:0; z-index:10; display:flex; flex-direction:column;
+  align-items:center; justify-content:center; gap:clamp(10px,2.2vh,22px);
+  text-align:center; padding:clamp(14px,3vw,40px);
+  background:
+    radial-gradient(70% 60% at 50% 32%,rgba(72,120,36,.28) 0%,rgba(10,16,7,0) 70%),
+    linear-gradient(180deg,rgba(9,14,6,.94) 0%,rgba(6,10,4,.97) 100%);
+  transition:opacity .45s ease;
+}
+#boot.hidden{opacity:0;pointer-events:none}
+.brand .title{
+  font-size:clamp(26px,4.6vw,58px); font-weight:900; letter-spacing:.01em; line-height:1.05;
+  color:#f4ffe9; text-shadow:0 3px 0 #233a13,0 10px 28px rgba(0,0,0,.7);
+}
+.brand .title b{color:var(--green)}
+.brand .sub{
+  margin-top:.55em; font-size:clamp(10px,1.35vw,15px); letter-spacing:.32em;
+  text-transform:uppercase; color:#a9bd9b;
+}
+#play{
+  appearance:none; border:0; cursor:pointer; margin-top:clamp(4px,1vh,10px);
+  padding:clamp(11px,1.8vh,17px) clamp(34px,6vw,72px);
+  font:900 clamp(16px,2vw,24px)/1 "Trebuchet MS",sans-serif; letter-spacing:.04em;
+  color:#0d1a06; text-transform:uppercase;
+  background:linear-gradient(180deg,#a8e664 0%,#7ac943 45%,#55a32f 100%);
+  border-radius:12px; border-bottom:4px solid #2f6419;
+  box-shadow:0 12px 34px rgba(96,190,48,.28),inset 0 1px 0 rgba(255,255,255,.55);
+  transition:transform .12s ease,filter .12s ease;
+}
+#play:hover{filter:brightness(1.07);transform:translateY(-1px)}
+#play:active{transform:translateY(1px)}
+#play:disabled{opacity:.6;cursor:default}
+.note{
+  max-width:min(560px,86%); font-size:clamp(10px,1.25vw,14px); line-height:1.6; color:#aab8a1;
+}
+.note b{color:#d7e8cd}
+.progress{width:min(520px,80%);display:flex;flex-direction:column;align-items:center;gap:8px}
+.bar{
+  width:100%; height:10px; border-radius:999px; overflow:hidden;
+  background:rgba(255,255,255,.09); box-shadow:inset 0 1px 3px rgba(0,0,0,.6);
+}
+#bar{
+  width:0%; height:100%; border-radius:999px;
+  background:linear-gradient(90deg,#67b93a,#9be25a);
+  box-shadow:0 0 14px rgba(139,215,78,.55); transition:width .18s linear;
+}
+.status{font-size:clamp(11px,1.35vw,15px);font-weight:700;color:#dfeed6}
+.detail{font-size:clamp(9px,1.1vw,12px);color:#8fa184;font-variant-numeric:tabular-nums}
+#error{display:flex;flex-direction:column;align-items:center;gap:10px;max-width:min(640px,88%)}
+#error-msg{font-size:clamp(11px,1.3vw,14px);line-height:1.55;color:#ffd9d3;word-break:break-word}
+#error-msg .hint{display:block;margin-top:6px;color:#c7a9a2;font-size:.92em}
+#retry{
+  appearance:none;border:0;cursor:pointer;border-radius:9px;padding:9px 22px;
+  font:800 13px/1 "Trebuchet MS",sans-serif;color:#2a110c;
+  background:linear-gradient(180deg,#ffb3a5,#ff8270);border-bottom:3px solid #a4473a;
+}
+.credits{position:absolute;bottom:clamp(7px,1.3vh,14px);display:flex;align-items:center;gap:8px;opacity:.5}
+.credits img{height:clamp(16px,2.2vw,24px);width:auto;filter:grayscale(1)}
+.credits span{font-size:clamp(8px,1vw,10px);letter-spacing:.12em;text-transform:uppercase}
+#fs{
+  position:absolute; right:12px; bottom:12px; z-index:20; display:grid; place-items:center;
+  width:42px; height:42px; border-radius:10px; cursor:pointer;
+  color:#e7f2df; background:rgba(8,14,6,.55); border:1px solid rgba(255,255,255,.16);
+  backdrop-filter:blur(6px); opacity:0; transition:opacity .2s ease,background .15s ease;
+}
+#fs:hover{background:rgba(20,32,13,.8)}
+#stage:hover #fs,#fs:focus-visible{opacity:1}
+#fs[hidden]{display:none}
+#warn{
+  position:absolute; top:0; left:0; right:0; z-index:30; display:none;
+  padding:6px 10px; pointer-events:none;
+}
+#warn .msg{
+  pointer-events:auto; margin:4px auto; max-width:92%; padding:8px 12px; border-radius:8px;
+  font-size:13px; line-height:1.45; color:#241a04;
+  background:#ffe58a; box-shadow:0 6px 18px rgba(0,0,0,.45);
+}
+#warn .msg.error{background:#ff7a68;color:#2b0b06}
+noscript{position:absolute;inset:0;display:grid;place-items:center;background:#0a0d08;font-size:18px}
+@media (max-aspect-ratio: 4/3){
+  #stage{width:100vw;height:100vh;aspect-ratio:auto}
+}
+@media (max-width:640px){
+  .credits{display:none}
+  #fs{opacity:.9}
+}
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="unity-canvas" width="1280" height="720" tabindex="-1"></canvas>
+  <div id="warn"></div>
+  <button id="fs" title="Fullscreen (F11)" aria-label="Toggle fullscreen" hidden>
+    <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>
+    </svg>
+  </button>
+
+  <div id="boot">
+    <div class="brand">
+      <div class="title">Plants vs. Zombies <b>RH</b></div>
+      <div class="sub">Recovered WebGL build</div>
+    </div>
+
+    <button id="play">Play</button>
+
+    <div class="note" id="note">
+      First launch streams about <b>610 MB</b> of game data from GitHub.<br>
+      It is cached, so future launches are much faster.
+    </div>
+
+    <div class="progress" id="prog" hidden>
+      <div class="bar"><div id="bar"></div></div>
+      <div class="status" id="status">Preparing&hellip;</div>
+      <div class="detail" id="detail"></div>
+    </div>
+
+    <div id="error" hidden>
+      <div id="error-msg"></div>
+      <button id="retry">Retry</button>
+    </div>
+
+    <div class="credits">
+      <img src="data:image/png;base64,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" alt="Unity">
+      <span>Powered by Unity</span>
+    </div>
+  </div>
+
+  <noscript>JavaScript is required to play.</noscript>
+</div>
+
+<script>
+function createUnityInstance(t,n,c){function d(e,t){if(!d.aborted&&n.showBanner)return"error"==t&&(d.aborted=!0),n.showBanner(e,t);switch(t){case"error":console.error(e);break;case"warning":console.warn(e);break;default:console.log(e)}}function r(e){var t=e.reason||e.error,n=t?t.toString():e.message||e.reason||"",r=t&&t.stack?t.stack.toString():"";(n+="\n"+(r=r.startsWith(n)?r.substring(n.length):r).trim())&&l.stackTraceRegExp&&l.stackTraceRegExp.test(n)&&D(n,e.filename||t&&(t.fileName||t.sourceURL)||"",e.lineno||t&&(t.lineNumber||t.line)||0)}function e(e,t,n){var r=e[t];void 0!==r&&r||(console.warn('Config option "'+t+'" is missing or empty. Falling back to default value: "'+n+'". Consider updating your WebGL template to include the missing config option.'),e[t]=n)}c=c||function(){};var o,l={canvas:t,webglContextAttributes:{preserveDrawingBuffer:!1,powerPreference:2},cacheControl:function(e){return e==l.dataUrl||e.match(/\.bundle/)?"must-revalidate":"no-store"},streamingAssetsUrl:"StreamingAssets",downloadProgress:{},deinitializers:[],intervals:{},setInterval:function(e,t){e=window.setInterval(e,t);return this.intervals[e]=!0,e},clearInterval:function(e){delete this.intervals[e],window.clearInterval(e)},preRun:[],postRun:[],print:function(e){console.log(e)},printErr:function(e){console.error(e),"string"==typeof e&&-1!=e.indexOf("wasm streaming compile failed")&&(-1!=e.toLowerCase().indexOf("mime")?d('HTTP Response Header "Content-Type" configured incorrectly on the server for file '+l.codeUrl+' , should be "application/wasm". Startup time performance will suffer.',"warning"):d('WebAssembly streaming compilation failed! This can happen for example if "Content-Encoding" HTTP header is incorrectly enabled on the server for file '+l.codeUrl+", but the file is not pre-compressed on disk (or vice versa). Check the Network tab in browser Devtools to debug server header configuration.","warning"))},locateFile:function(e){return e},disabledCanvasEvents:["contextmenu","dragstart"]};for(o in e(n,"companyName","Unity"),e(n,"productName","WebGL Player"),e(n,"productVersion","1.0"),n)l[o]=n[o];l.streamingAssetsUrl=new URL(l.streamingAssetsUrl,document.URL).href;var a=l.disabledCanvasEvents.slice();function i(e){e.preventDefault()}a.forEach(function(e){t.addEventListener(e,i)}),window.addEventListener("error",r),window.addEventListener("unhandledrejection",r);var s="",u="";function h(e){document.webkitCurrentFullScreenElement===t?t.style.width&&(s=t.style.width,u=t.style.height,t.style.width="100%",t.style.height="100%"):s&&(t.style.width=s,t.style.height=u,u=s="")}document.addEventListener("webkitfullscreenchange",h),l.deinitializers.push(function(){for(var e in l.disableAccessToMediaDevices(),a.forEach(function(e){t.removeEventListener(e,i)}),window.removeEventListener("error",r),window.removeEventListener("unhandledrejection",r),document.removeEventListener("webkitfullscreenchange",h),l.intervals)window.clearInterval(e);l.intervals={}}),l.QuitCleanup=function(){for(var e=0;e<l.deinitializers.length;e++)l.deinitializers[e]();l.deinitializers=[],"function"==typeof l.onQuit&&l.onQuit()};var f,p,m,g,b,v,w,y,S,C={Module:l,SetFullscreen:function(){if(l.SetFullscreen)return l.SetFullscreen.apply(l,arguments);l.print("Failed to set Fullscreen mode: Player not loaded yet.")},SendMessage:function(){if(l.SendMessage)return l.SendMessage.apply(l,arguments);l.print("Failed to execute SendMessage: Player not loaded yet.")},Quit:function(){return new Promise(function(e,t){l.shouldQuit=!0,l.onQuit=e})},GetMemoryInfo:function(){var e=l._getMemInfo();return{totalWASMHeapSize:l.HEAPU32[e>>2],usedWASMHeapSize:l.HEAPU32[1+(e>>2)],totalJSHeapSize:l.HEAPF64[1+(e>>3)],usedJSHeapSize:l.HEAPF64[2+(e>>3)]}}};function k(e,t,n){-1==e.indexOf("fullscreen error")&&(l.startupErrorHandler?l.startupErrorHandler(e,t,n):l.errorHandler&&l.errorHandler(e,t,n)||(console.log("Invoking error handler due to\n"+e),"function"==typeof dump&&dump("Invoking error handler due to\n"+e),k.didShowErrorMessage||(-1!=(e="An error occurred running the Unity content on this page. See your browser JavaScript console for more info. The error was:\n"+e).indexOf("DISABLE_EXCEPTION_CATCHING")?e="An exception has occurred, but exception handling has been disabled in this build. If you are the developer of this content, enable exceptions in your project WebGL player settings to be able to catch the exception or see the stack trace.":-1!=e.indexOf("Cannot enlarge memory arrays")?e="Out of memory. If you are the developer of this content, try allocating more memory to your WebGL build in the WebGL player settings.":-1==e.indexOf("Invalid array buffer length")&&-1==e.indexOf("Invalid typed array length")&&-1==e.indexOf("out of memory")&&-1==e.indexOf("could not allocate memory")||(e="The browser could not allocate enough memory for the WebGL content. If you are the developer of this content, try allocating less memory to your WebGL build in the WebGL player settings."),alert(e),k.didShowErrorMessage=!0)))}function x(e,t){var n="(wasm-function\\[)(\\d+)(\\])",r=new RegExp(n);return e.replace(new RegExp(n,"g"),function(e){e=e.match(r);return e[1]+(t[e[2]]?t[e[2]]+"@":"")+e[2]+e[3]})}function D(r,o,a){l.symbols?k(x(r,l.symbols),o,a):l.symbolsUrl?R("symbolsUrl").then(function(e){for(var t="",n=0;n<e.length;n++)t+=String.fromCharCode(e[n]);l.symbols=JSON.parse(t),k(x(r,l.symbols),o,a)}).catch(function(e){k(r,o,a)}):k(r,o,a)}function P(e,t){if("symbolsUrl"!=e){var n=l.downloadProgress[e],r=(n=n||(l.downloadProgress[e]={started:!1,finished:!1,lengthComputable:!1,total:0,loaded:0}),"object"!=typeof t||"progress"!=t.type&&"load"!=t.type||(n.started||(n.started=!0,n.lengthComputable=t.lengthComputable),n.total=t.total,n.loaded=t.loaded,"load"==t.type&&(n.finished=!0)),0),o=0,a=0,i=0,s=0;for(e in l.downloadProgress){if(!(n=l.downloadProgress[e]).started)return;a++,n.lengthComputable?(r+=n.loaded,o+=n.total,i++):n.finished||s++}c(.9*(a?(a-s-(o?i*(o-r)/o:0))/a:0))}}function U(){var e=this;this.isConnected=this.connect().then(function(){return e.cleanUpCache()}),this.isConnected.catch(function(e){e="Error when initializing cache: "+e,console.log("[UnityCache] "+e)})}function E(e){console.log("[UnityCache] "+e)}function T(e){return T.link=T.link||document.createElement("a"),T.link.href=e,T.link.href}l.SystemInfo=function(){var e,t,n,r,o=navigator.userAgent+" ",a=[["Firefox","Firefox"],["OPR","Opera"],["Edg","Edge"],["SamsungBrowser","Samsung Browser"],["Trident","Internet Explorer"],["MSIE","Internet Explorer"],["Chrome","Chrome"],["CriOS","Chrome on iOS Safari"],["FxiOS","Firefox on iOS Safari"],["Safari","Safari"]];function i(e,t,n){return(e=RegExp(e,"i").exec(t))&&e[n]}for(var s=0;s<a.length;++s)if(t=i(a[s][0]+"[/ ](.*?)[ \\)]",o,1)){e=a[s][1];break}"Safari"==e&&(t=i("Version/(.*?) ",o,1)),"Internet Explorer"==e&&(t=i("rv:(.*?)\\)? ",o,1)||t);for(var c=[["Windows (.*?)[;)]","Windows"],["Android ([0-9_.]+)","Android"],["iPhone OS ([0-9_.]+)","iPhoneOS"],["iPad.*? OS ([0-9_.]+)","iPadOS"],["FreeBSD( )","FreeBSD"],["OpenBSD( )","OpenBSD"],["Linux|X11()","Linux"],["Mac OS X ([0-9_\\.]+)","MacOS"],["bot|google|baidu|bing|msn|teoma|slurp|yandex","Search Bot"]],d=0;d<c.length;++d)if(l=i(c[d][0],o,1)){n=c[d][1],l=l.replace(/_/g,".");break}var u,l={"NT 5.0":"2000","NT 5.1":"XP","NT 5.2":"Server 2003","NT 6.0":"Vista","NT 6.1":"7","NT 6.2":"8","NT 6.3":"8.1","NT 10.0":"10"}[l]||l,h=((h=document.createElement("canvas"))&&(u=(f=h.getContext("webgl2"))?2:0,f||(f=h&&h.getContext("webgl"))&&(u=1),f&&(r=f.getExtension("WEBGL_debug_renderer_info")&&f.getParameter(37446)||f.getParameter(7937))),"undefined"!=typeof SharedArrayBuffer),f="object"==typeof WebAssembly&&"function"==typeof WebAssembly.compile;return{width:screen.width,height:screen.height,userAgent:o.trim(),browser:e||"Unknown browser",browserVersion:t||"Unknown version",mobile:/Mobile|Android|iP(ad|hone)/.test(navigator.appVersion),os:n||"Unknown OS",osVersion:l||"Unknown OS Version",gpu:r||"Unknown GPU",language:navigator.userLanguage||navigator.language,hasWebGL:u,hasCursorLock:!!document.body.requestPointerLock,hasFullscreen:!!document.body.requestFullscreen||!!document.body.webkitRequestFullscreen,hasThreads:h,hasWasm:f,hasWasmThreads:!1}}(),l.abortHandler=function(e){return D(e,"",0),!0},Error.stackTraceLimit=Math.max(Error.stackTraceLimit||0,50),l.readBodyWithProgress=function(a,i,s){var e=a.body?a.body.getReader():void 0,c=void 0!==a.headers.get("Content-Length"),d=function(e,t){if(!t)return 0;var t=e.headers.get("Content-Encoding"),n=parseInt(e.headers.get("Content-Length")),r=536870912;switch(t){case"br":return Math.min(Math.round(2*n),r);case"gzip":return Math.min(Math.round(1.6*n),r);default:return n}}(a,c),u=new Uint8Array(d),l=[],h=0,f=0;return c||console.warn("[UnityCache] Response is served without Content-Length header. Please reconfigure server to include valid Content-Length for better download performance."),function o(){return void 0===e?a.arrayBuffer().then(function(e){var t=new Uint8Array(e);return i({type:"progress",response:a,total:e.length,loaded:0,lengthComputable:c,chunk:s?t:null}),t}):e.read().then(function(e){if(e.done){if(h===d)return u;if(h<d)return u.slice(0,h);for(var t=new Uint8Array(h),n=(t.set(u,0),f),r=0;r<l.length;++r)t.set(l[r],n),n+=l[r].length;return t}return h+e.value.length<=u.length?(u.set(e.value,h),f=h+e.value.length):l.push(e.value),h+=e.value.length,i({type:"progress",response:a,total:Math.max(d,h),loaded:h,lengthComputable:c,chunk:s?e.value:null}),o()})}().then(function(e){return i({type:"load",response:a,total:e.length,loaded:e.length,lengthComputable:c,chunk:null}),a.parsedBody=e,a})},l.fetchWithProgress=function(e,t){var n=function(){};return t&&t.onProgress&&(n=t.onProgress),fetch(e,t).then(function(e){return l.readBodyWithProgress(e,n,t.enableStreamingDownload)})},l.UnityCache=(f={name:"UnityCache",version:4},p={name:"RequestMetaDataStore",version:1},m="RequestStore",g="WebAssembly",b=window.indexedDB||window.mozIndexedDB||window.webkitIndexedDB||window.msIndexedDB,v=null,U.getInstance=function(){return v=v||new U},U.destroyInstance=function(){return v?v.close().then(function(){v=null}):Promise.resolve()},U.prototype.clearCache=function(){var r=this;return this.isConnected.then(function(){return r.execute(p.name,"clear",[])}).then(function(){return r.cache.keys()}).then(function e(t){var n;return 0===t.length?Promise.resolve():(n=t.pop(),r.cache.delete(n).then(function(){return e(t)}))})},U.UnityCacheDatabase=f,U.RequestMetaDataStore=p,U.MaximumCacheSize=1073741824,U.prototype.loadRequest=function(e){var t=this;return t.isConnected.then(function(){return Promise.all([t.cache.match(e),t.loadRequestMetaData(e)])}).then(function(e){if(void 0!==e[0]&&void 0!==e[1])return{response:e[0],metaData:e[1]}})},U.prototype.loadRequestMetaData=function(e){e="string"==typeof e?e:e.url;return this.execute(p.name,"get",[e])},U.prototype.updateRequestMetaData=function(e){return this.execute(p.name,"put",[e])},U.prototype.storeRequest=function(e,t){var n=this;return n.isConnected.then(function(){return n.cache.put(e,t)})},U.prototype.close=function(){return this.isConnected.then(function(){this.database&&(this.database.close(),this.database=null),this.cache&&(this.cache=null)}.bind(this))},U.prototype.connect=function(){var o=this;return void 0===b?Promise.reject(new Error("Could not connect to cache: IndexedDB is not supported.")):void 0===window.caches?Promise.reject(new Error("Could not connect to cache: Cache API is not supported.")):new Promise(function(t,n){try{function r(){o.openDBTimeout&&(clearTimeout(o.openDBTimeout),o.openDBTimeout=null)}o.openDBTimeout=setTimeout(function(){void 0===o.database&&n(new Error("Could not connect to cache: Database timeout."))},2e4);var e=b.open(f.name,f.version);e.onupgradeneeded=o.upgradeDatabase.bind(o),e.onsuccess=function(e){r(),o.database=e.target.result,t()},e.onerror=function(e){r(),o.database=null,n(new Error("Could not connect to database."))}}catch(e){r(),o.database=null,o.cache=null,n(new Error("Could not connect to cache: Could not connect to database."))}}).then(function(){var e=f.name+"_"+l.companyName+"_"+l.productName;return caches.open(e)}).then(function(e){o.cache=e})},U.prototype.upgradeDatabase=function(e){var t,e=e.target.result;e.objectStoreNames.contains(p.name)||(t=e.createObjectStore(p.name,{keyPath:"url"}),["accessedAt","updatedAt"].forEach(function(e){t.createIndex(e,e)})),e.objectStoreNames.contains(m)&&e.deleteObjectStore(m),e.objectStoreNames.contains(g)&&e.deleteObjectStore(g)},U.prototype.execute=function(a,i,s){return this.isConnected.then(function(){return new Promise(function(t,n){try{var e,r,o;null===this.database?n(new Error("indexedDB access denied")):(e=-1!=["put","delete","clear"].indexOf(i)?"readwrite":"readonly",r=this.database.transaction([a],e).objectStore(a),"openKeyCursor"==i&&(r=r.index(s[0]),s=s.slice(1)),(o=r[i].apply(r,s)).onsuccess=function(e){t(e.target.result)},o.onerror=function(e){n(e)})}catch(e){n(e)}}.bind(this))}.bind(this))},U.prototype.getMetaDataEntries=function(){var r=this,o=0,a=[];return new Promise(function(t,n){var e=r.database.transaction([p.name],"readonly").objectStore(p.name).openCursor();e.onsuccess=function(e){e=e.target.result;e?(o+=e.value.size,a.push(e.value),e.continue()):t({metaDataEntries:a,cacheSize:o})},e.onerror=function(e){n(e)}})},U.prototype.cleanUpCache=function(){var i=this;return this.getMetaDataEntries().then(function(e){for(var t=e.metaDataEntries,n=e.cacheSize,r=[],o=[],a=0;a<t.length;++a)t[a].version==l.productVersion?o.push(t[a]):(r.push(t[a]),n-=t[a].size);o.sort(function(e,t){return e.accessedAt-t.accessedAt});for(a=0;a<o.length&&!(n<U.MaximumCacheSize);++a)r.push(o[a]),n-=o[a].size;return function e(){var t;return 0===r.length?Promise.resolve():(t=r.pop(),i.cache.delete(t.url).then(function(e){if(e)return r=t.url,new Promise(function(e,t){var n=i.database.transaction([p.name],"readwrite");n.objectStore(p.name).delete(r),n.oncomplete=e,n.onerror=t});var r}).then(e))}()})},U),l.cachedFetch=(w=l.UnityCache,y=l.fetchWithProgress,S=l.readBodyWithProgress,function(o,a){var e,t,i=w.getInstance(),s=T("string"==typeof o?o:o.url),c={enabled:(e=s,(!(t=a)||!t.method||"GET"===t.method)&&((!t||-1!=["must-revalidate","immutable"].indexOf(t.control))&&!!e.match("^https?://")))};function d(n,r){return fetch(n,r).then(function(e){var t;return!c.enabled||c.revalidated?e:304===e.status?(c.revalidated=!0,i.updateRequestMetaData(c.metaData).then(function(){E("'"+c.metaData.url+"' successfully revalidated and served from the indexedDB cache")}).catch(function(e){E("'"+c.metaData.url+"' successfully revalidated but not stored in the indexedDB cache due to the error: "+e)}),S(c.response,r.onProgress,r.enableStreamingDownload)):200==e.status?(c.response=e,c.metaData.updatedAt=c.metaData.accessedAt,c.revalidated=!0,t=e.clone(),S(e,r.onProgress,r.enableStreamingDownload).then(function(e){return c.metaData.size=e.parsedBody.length,Promise.all([i.storeRequest(n,t),i.updateRequestMetaData(c.metaData)]).then(function(){E("'"+s+"' successfully downloaded and stored in the indexedDB cache")}).catch(function(e){E("'"+s+"' successfully downloaded but not stored in the indexedDB cache due to the error: "+e)}),e})):(E("'"+s+"' request failed with status: "+e.status+" "+e.statusText),S(e,r.onProgress,r.enableStreamingDownload))})}return a&&(c.control=a.control,c.companyName=a.companyName,c.productName=a.productName,c.productVersion=a.productVersion),c.revalidated=!1,c.metaData={url:s,accessedAt:Date.now(),version:c.productVersion},c.response=null,c.enabled?i.loadRequest(s).then(function(e){var n,r,t;return e?(n=e.response,r=e.metaData,c.response=n,c.metaData.size=r.size,c.metaData.updatedAt=r.updatedAt,"immutable"==c.control?(c.revalidated=!0,i.updateRequestMetaData(r).then(function(){E("'"+c.metaData.url+"' served from the indexedDB cache without revalidation")}),S(n,a.onProgress,a.enableStreamingDownload)):(e=s,(t=window.location.href.match(/^[a-z]+:\/\/[^\/]+/))&&!e.lastIndexOf(t[0],0)||!n.headers.get("Last-Modified")&&!n.headers.get("ETag")?(e=(a=a||{}).headers||{},a.headers=e,n.headers.get("Last-Modified")?(e["If-Modified-Since"]=n.headers.get("Last-Modified"),e["Cache-Control"]="no-cache"):n.headers.get("ETag")&&(e["If-None-Match"]=n.headers.get("ETag"),e["Cache-Control"]="no-cache"),d(o,a)):fetch(s,{method:"HEAD"}).then(function(t){return c.revalidated=["Last-Modified","ETag"].every(function(e){return!n.headers.get(e)||n.headers.get(e)==t.headers.get(e)}),c.revalidated?(i.updateRequestMetaData(r).then(function(){E("'"+c.metaData.url+"' successfully revalidated and served from the indexedDB cache")}),S(c.response,a.onProgress,a.enableStreamingDownload)):d(o,a)}))):d(o,a)}).catch(function(e){return E("Failed to load '"+c.metaData.url+"' from indexedDB cache due to the error: "+e),y(o,a)}):y(o,a)});var L={};function R(n){P(n);var e=l.cacheControl(l[n]),t=l.companyName&&l.productName?l.cachedFetch:l.fetchWithProgress,r=l[n],r=/file:\/\//.exec(r)?"same-origin":void 0;return t(l[n],{method:"GET",companyName:l.companyName,productName:l.productName,productVersion:l.productVersion,control:e,mode:r,onProgress:function(e){P(n,e)}}).then(function(e){return i=e.parsedBody,s=l[n],new Promise(function(e,t){try{for(var n in L){var r,o,a;if(L[n].hasUnityMarker(i))return s&&console.log('You can reduce startup time if you configure your web server to add "Content-Encoding: '+n+'" response header when serving "'+s+'" file.'),(r=L[n]).worker||(o=URL.createObjectURL(new Blob(["this.require = ",r.require.toString(),"; this.decompress = ",r.decompress.toString(),"; this.onmessage = ",function(e){e={id:e.data.id,decompressed:this.decompress(e.data.compressed)};postMessage(e,e.decompressed?[e.decompressed.buffer]:[])}.toString(),"; postMessage({ ready: true });"],{type:"application/javascript"})),r.worker=new Worker(o),r.worker.onmessage=function(e){e.data.ready?URL.revokeObjectURL(o):(this.callbacks[e.data.id](e.data.decompressed),delete this.callbacks[e.data.id])},r.worker.callbacks={},r.worker.nextCallbackId=0),a=r.worker.nextCallbackId++,r.worker.callbacks[a]=e,void r.worker.postMessage({id:a,compressed:i},[i.buffer])}e(i)}catch(e){t(e)}});var i,s}).catch(function(e){var t="Failed to download file "+l[n];"file:"==location.protocol?d(t+". Loading web pages via a file:// URL without a web server is not supported by this browser. Please use a local development web server to host Unity content, or use the Unity Build and Run option.","error"):console.error(t)})}function I(){Promise.all([R("frameworkUrl").then(function(e){var s=URL.createObjectURL(new Blob([e],{type:"application/javascript"}));return new Promise(function(a,e){var i=document.createElement("script");i.src=s,i.onload=function(){if("undefined"==typeof unityFramework||!unityFramework){var e,t=[["br","br"],["gz","gzip"]];for(e in t){var n,r=t[e];if(l.frameworkUrl.endsWith("."+r[0]))return n="Unable to parse "+l.frameworkUrl+"!","file:"==location.protocol?void d(n+" Loading pre-compressed (brotli or gzip) content via a file:// URL without a web server is not supported by this browser. Please use a local development web server to host compressed Unity content, or use the Unity Build and Run option.","error"):(n+=' This can happen if build compression was enabled but web server hosting the content was misconfigured to not serve the file with HTTP Response Header "Content-Encoding: '+r[1]+'" present. Check browser Console and Devtools Network tab to debug.',"br"==r[0]&&"http:"==location.protocol&&(r=-1!=["localhost","127.0.0.1"].indexOf(location.hostname)?"":"Migrate your server to use HTTPS.",n=/Firefox/.test(navigator.userAgent)?"Unable to parse "+l.frameworkUrl+'!<br>If using custom web server, verify that web server is sending .br files with HTTP Response Header "Content-Encoding: br". Brotli compression may not be supported in Firefox over HTTP connections. '+r+' See <a href="https://bugzilla.mozilla.org/show_bug.cgi?id=1670675">https://bugzilla.mozilla.org/show_bug.cgi?id=1670675</a> for more information.':"Unable to parse "+l.frameworkUrl+'!<br>If using custom web server, verify that web server is sending .br files with HTTP Response Header "Content-Encoding: br". Brotli compression may not be supported over HTTP connections. Migrate your server to use HTTPS.'),void d(n,"error"))}d("Unable to parse "+l.frameworkUrl+"! The file is corrupt, or compression was misconfigured? (check Content-Encoding HTTP Response Header on web server)","error")}var o=unityFramework;unityFramework=null,i.onload=null,URL.revokeObjectURL(s),a(o)},i.onerror=function(e){d("Unable to load file "+l.frameworkUrl+"! Check that the file exists on the remote server. (also check browser Console and Devtools Network tab to debug)","error")},document.body.appendChild(i),l.deinitializers.push(function(){document.body.removeChild(i)})})}),R("codeUrl")]).then(function(e){l.wasmBinary=e[1],e[0](l)});var e=R("dataUrl");l.preRun.push(function(){l.addRunDependency("dataUrl"),e.then(function(e){var t=new DataView(e.buffer,e.byteOffset,e.byteLength),n=0,r="UnityWebData1.0\0";if(!String.fromCharCode.apply(null,e.subarray(n,n+r.length))==r)throw"unknown data format";var o=t.getUint32(n+=r.length,!0);for(n+=4;n<o;){var a=t.getUint32(n,!0),i=(n+=4,t.getUint32(n,!0)),s=(n+=4,t.getUint32(n,!0)),c=(n+=4,String.fromCharCode.apply(null,e.subarray(n,n+s)));n+=s;for(var d=0,u=c.indexOf("/",d)+1;0<u;d=u,u=c.indexOf("/",d)+1)l.FS_createPath(c.substring(0,d),c.substring(d,u-1),!0,!0);l.FS_createDataFile(c,null,e.subarray(a,a+i),!0,!0,!0)}l.removeRunDependency("dataUrl")})})}return new Promise(function(e,t){var n;l.SystemInfo.hasWebGL?1==l.SystemInfo.hasWebGL?(n='Your browser does not support graphics API "WebGL 2" which is required for this content.',"Safari"==l.SystemInfo.browser&&parseInt(l.SystemInfo.browserVersion)<15&&(l.SystemInfo.mobile||1<navigator.maxTouchPoints?n+="\nUpgrade to iOS 15 or later.":n+="\nUpgrade to Safari 15 or later."),t(n)):l.SystemInfo.hasWasm?(l.startupErrorHandler=t,c(0),l.postRun.push(function(){c(1),delete l.startupErrorHandler,e(C)}),I()):t("Your browser does not support WebAssembly."):t("Your browser does not support WebGL.")})}
+</script>
+<script>
+(function () {
+  'use strict';
+
+  var REPO = 'hothost59/pvz-webgl';
+  var VERSION = 'v1';
+  var CHUNK = 15000000;
+  var DATA = { name: 'devbuild1.data', size: 571331000, chunk: CHUNK, parts: 39, type: 'application/octet-stream' };
+  var WASM = { name: 'devbuild1.wasm', size: 37970610, chunk: CHUNK, parts: 3, type: 'application/wasm' };
+  var FRAMEWORK = { name: 'devbuild1.framework.js', size: 453682, chunk: 453682, parts: 1, type: 'application/javascript' };
+
+  var params = new URLSearchParams(location.search);
+  var mode = params.get('cdn');
+  var bases = mode === 'local'
+    ? ['./Build/']
+    : mode === 'raw'
+      ? ['https://raw.githubusercontent.com/' + REPO + '/' + VERSION + '/Build/']
+      : [
+          'https://cdn.jsdelivr.net/gh/' + REPO + '@' + VERSION + '/Build/',
+          'https://raw.githubusercontent.com/' + REPO + '/' + VERSION + '/Build/'
+        ];
+
+  var $ = function (id) { return document.getElementById(id); };
+  var boot = $('boot'), prog = $('prog'), bar = $('bar'), statusEl = $('status'),
+      detailEl = $('detail'), play = $('play'), note = $('note'), errorBox = $('error'),
+      errorMsg = $('error-msg'), retry = $('retry'), warn = $('warn'), fs = $('fs'),
+      canvas = $('unity-canvas');
+
+  var totalBytes = DATA.size + WASM.size + FRAMEWORK.size;
+  var partProgress = new Map();
+  var lastPaint = 0;
+
+  function fmt(n) {
+    var mb = n / 1e6;
+    return mb >= 1000 ? (mb / 1000).toFixed(2) + ' GB' : mb.toFixed(1) + ' MB';
+  }
+  function partKey(spec, i) { return spec.name + '#' + i; }
+  function partSize(spec, i) { return Math.min(spec.chunk, spec.size - i * spec.chunk); }
+
+  function paint(force) {
+    var now = performance.now();
+    if (!force && now - lastPaint < 80) return;
+    lastPaint = now;
+    var got = 0;
+    partProgress.forEach(function (v) { got += v; });
+    var p = Math.min(1, got / totalBytes);
+    bar.style.width = (p * 100).toFixed(2) + '%';
+    detailEl.textContent = fmt(got) + ' / ' + fmt(totalBytes) + ' \u00b7 ' + Math.floor(p * 100) + '%';
+  }
+
+  function sleep(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+
+  async function fetchPart(spec, i) {
+    var expected = partSize(spec, i);
+    var fileName = spec.parts === 1 ? spec.name : spec.name + '.part' + String(i).padStart(2, '0');
+    var k = partKey(spec, i);
+    var lastErr = null;
+    partProgress.set(k, 0);
+
+    for (var attemptNo = 0; attemptNo < 3; attemptNo++) {
+      for (var b = 0; b < bases.length; b++) {
+        var controller = new AbortController();
+        var stallTimer = null;
+        var arm = function (ms) {
+          clearTimeout(stallTimer);
+          stallTimer = setTimeout(function () { controller.abort(); }, ms);
+        };
+        try {
+          arm(45000);
+          var res = await fetch(bases[b] + fileName, { cache: 'force-cache', signal: controller.signal });
+          clearTimeout(stallTimer);
+          if (!res.ok) throw new Error('HTTP ' + res.status + ' ' + res.statusText);
+
+          var blob;
+          partProgress.set(k, 0);
+          if (!res.body || !res.body.getReader) {
+            var ab = await res.arrayBuffer();
+            partProgress.set(k, ab.byteLength);
+            paint(true);
+            blob = new Blob([ab], { type: spec.type });
+          } else {
+            var reader = res.body.getReader();
+            var chunks = [];
+            var got = 0;
+            for (;;) {
+              arm(45000);
+              var r = await reader.read();
+              clearTimeout(stallTimer);
+              if (r.done) break;
+              if (r.value) {
+                chunks.push(r.value);
+                got += r.value.byteLength;
+                partProgress.set(k, got);
+                paint(false);
+              }
+            }
+            blob = new Blob(chunks, { type: spec.type });
+          }
+
+          if (blob.size !== expected) throw new Error('size mismatch (' + blob.size + ' != ' + expected + ')');
+          partProgress.set(k, expected);
+          paint(true);
+          return blob;
+        } catch (e) {
+          clearTimeout(stallTimer);
+          lastErr = e;
+          partProgress.set(k, 0);
+          paint(true);
+        }
+      }
+      await sleep(400 * (attemptNo + 1));
+    }
+    throw new Error('Could not download ' + fileName + (lastErr ? ' (' + (lastErr.message || lastErr) + ')' : ''));
+  }
+
+  async function downloadAll() {
+    var queue = [{ spec: FRAMEWORK, i: 0 }];
+    for (var w = 0; w < WASM.parts; w++) queue.push({ spec: WASM, i: w });
+    for (var d = 0; d < DATA.parts; d++) queue.push({ spec: DATA, i: d });
+
+    var results = new Map();
+    var next = 0;
+    var failure = null;
+
+    async function worker() {
+      for (;;) {
+        if (failure) return;
+        var item = queue[next++];
+        if (!item) return;
+        try {
+          results.set(partKey(item.spec, item.i), await fetchPart(item.spec, item.i));
+        } catch (e) {
+          failure = e;
+          return;
+        }
+      }
+    }
+
+    var workers = [];
+    for (var i = 0; i < Math.min(5, queue.length); i++) workers.push(worker());
+    await Promise.all(workers);
+    if (failure) throw failure;
+
+    var fwBlob = new Blob([results.get(partKey(FRAMEWORK, 0))], { type: FRAMEWORK.type });
+    var wasmBlobs = [];
+    for (var j = 0; j < WASM.parts; j++) wasmBlobs.push(results.get(partKey(WASM, j)));
+    var dataBlobs = [];
+    for (var k = 0; k < DATA.parts; k++) dataBlobs.push(results.get(partKey(DATA, k)));
+    var wasmBlob = new Blob(wasmBlobs, { type: WASM.type });
+    var dataBlob = new Blob(dataBlobs, { type: DATA.type });
+
+    if (fwBlob.size !== FRAMEWORK.size) throw new Error('Framework size mismatch');
+    if (wasmBlob.size !== WASM.size) throw new Error('WebAssembly size mismatch');
+    if (dataBlob.size !== DATA.size) throw new Error('Game data size mismatch');
+
+    return {
+      frameworkUrl: URL.createObjectURL(fwBlob),
+      codeUrl: URL.createObjectURL(wasmBlob),
+      dataUrl: URL.createObjectURL(dataBlob)
+    };
+  }
+
+  function showBanner(msg, type) {
+    var div = document.createElement('div');
+    div.className = 'msg' + (type === 'error' ? ' error' : '');
+    div.innerHTML = msg;
+    warn.appendChild(div);
+    warn.style.display = 'block';
+    if (type !== 'error') {
+      setTimeout(function () {
+        div.remove();
+        if (!warn.children.length) warn.style.display = 'none';
+      }, 6000);
+    }
+  }
+
+  function fail(e) {
+    console.error(e);
+    prog.hidden = true;
+    errorBox.hidden = false;
+    errorMsg.textContent = String((e && e.message) || e);
+    var hint = document.createElement('span');
+    hint.className = 'hint';
+    hint.textContent = 'The CDN or your connection may be having trouble. Check your internet and retry.';
+    errorMsg.appendChild(hint);
+    retry.hidden = false;
+  }
+
+  function start() {
+    play.disabled = true;
+    play.hidden = true;
+    note.hidden = true;
+    errorBox.hidden = true;
+    retry.hidden = true;
+    prog.hidden = false;
+    statusEl.textContent = 'Downloading game data\u2026';
+    paint(true);
+
+    var urls;
+    downloadAll().then(function (u) {
+      urls = u;
+      statusEl.textContent = 'Starting game\u2026';
+      detailEl.textContent = 'Loading engine and assets. The first launch can take a minute.';
+      bar.style.width = '100%';
+
+      var config = {
+        dataUrl: urls.dataUrl,
+        frameworkUrl: urls.frameworkUrl,
+        codeUrl: urls.codeUrl,
+        streamingAssetsUrl: 'StreamingAssets',
+        companyName: 'LanPiaoPiao',
+        productName: 'PlantsVsZombiesRH',
+        productVersion: '3.8.1',
+        autoSyncPersistentDataPath: true,
+        showBanner: showBanner
+      };
+
+      if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
+        config.devicePixelRatio = 1;
+      }
+
+      return createUnityInstance(canvas, config, function (progress) {
+        detailEl.textContent = 'Initializing\u2026 ' + (Math.max(0, Math.min(1, progress)) * 100).toFixed(0) + '%';
+      });
+    }).then(function (instance) {
+      statusEl.textContent = 'Ready';
+      detailEl.textContent = '';
+      boot.classList.add('hidden');
+      fs.hidden = false;
+      fs.addEventListener('click', function () { instance.SetFullscreen(1); });
+      canvas.focus();
+      setTimeout(function () {
+        try {
+          URL.revokeObjectURL(urls.dataUrl);
+          URL.revokeObjectURL(urls.codeUrl);
+          URL.revokeObjectURL(urls.frameworkUrl);
+        } catch (e) { /* ignore */ }
+      }, 8000);
+    }).catch(fail);
+  }
+
+  play.addEventListener('click', start);
+  retry.addEventListener('click', function () { location.reload(); });
+})();
+</script>
+</body>
+</html>
